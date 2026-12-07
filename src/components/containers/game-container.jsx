@@ -1,7 +1,7 @@
 import React, { Component } from "react";
 import GridBackGround from "../grid-background";
 import TileContainer from "./tile-container";
-var classNames = require('classnames');
+import classNames from 'classnames';
 
 export default class GameContainer extends Component {
     handleTryAgain = () => {
